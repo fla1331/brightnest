@@ -608,7 +608,134 @@ padding-top:20px;
 text-align:center;
 }
 
+/* ===== POLÍTICA DE PRIVACIDADE ===== */
+.politica-content {
+    background: white;
+    border-radius: 30px;
+    padding: 50px;
+    border: 1px solid var(--border);
+}
 
+.politica-content h3 {
+    margin-top: 25px;
+    color: var(--primary-dark);
+}
+
+.politica-content p {
+    color: var(--text);
+    margin: 10px 0;
+}
+
+.politica-content ul {
+    color: var(--text);
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.politica-content ul li {
+    margin: 5px 0;
+}
+
+/* ===== CONTATO ===== */
+.contato-content {
+    background: white;
+    border-radius: 30px;
+    padding: 50px;
+    border: 1px solid var(--border);
+    text-align: center;
+}
+
+.contato-content .contato-email {
+    font-size: 1.5rem;
+    color: var(--primary);
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.contato-content .contato-info {
+    color: var(--text);
+    font-size: 1.1rem;
+}
+
+/* ===== CARD DO TRAVEL NOMAD (DESTAQUE) ===== */
+.card-destaque {
+    background: white;
+    padding: 32px 28px;
+    border-radius: 26px;
+    border: 3px solid var(--primary);
+    transition: .3s;
+    box-shadow: 0 10px 30px rgba(0,0,0,.03);
+    position: relative;
+    grid-column: span 2;
+}
+
+.card-destaque:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.08);
+}
+
+.card-destaque .badge-destaque {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 5px 16px;
+    border-radius: 30px;
+    font-size: .7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.card-destaque .tag-idomas {
+    display: inline-block;
+    background: #edf1ed;
+    color: var(--green);
+    padding: 3px 12px;
+    border-radius: 30px;
+    font-size: .65rem;
+    font-weight: 700;
+    margin-left: 8px;
+}
+
+.card-destaque .card-icone-viagem {
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    color: white;
+    font-size: 1.7rem;
+    margin-bottom: 20px;
+}
+
+.card-destaque .btn-visitar {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: .3s;
+    margin-top: 10px;
+}
+
+.card-destaque .btn-visitar:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+@media(max-width:768px){
+    .card-destaque {
+        grid-column: span 1;
+    }
+    
+    .card-destaque .card-icone-viagem {
+        margin: 0 auto 20px;
+    }
+}
 
 </style>
 
@@ -636,13 +763,13 @@ text-align:center;
 
 <a href="/">Início</a>
 
-<a href="#conteudos">Explorar</a>
-
-<a href="#categorias">Categorias</a>
+<a href="#conteudos">Projetos</a>
 
 <a href="#sobre">Sobre</a>
 
-<a href="/contato.html" class="btn-outline">Contato</a>
+<a href="#contato">Contato</a>
+
+<a href="#politica" class="btn-outline">Privacidade</a>
 
 
 </nav>
@@ -692,7 +819,7 @@ A BrightNest reúne conteúdos, ideias e informações para ajudar você a desco
 
 <a href="#conteudos" class="btn-primary">
 
-Explorar conteúdos
+Explorar projetos
 
 </a>
 
@@ -711,7 +838,8 @@ Conhecer a BrightNest
 
 
 </section>
-<!-- CONTEÚDOS -->
+
+<!-- CONTEÚDOS / PROJETOS -->
 
 <section class="section" id="conteudos">
 
@@ -720,23 +848,46 @@ Conhecer a BrightNest
 
 <span class="section-label">
 <i class="fa-solid fa-layer-group"></i>
-Nossos conteúdos
+Nossos projetos
 </span>
 
 
 <h2 class="section-title">
-Explore temas e encontre novas ideias
+Explore nossos conteúdos
 </h2>
 
 
 <p class="section-sub">
-Conteúdos organizados por categorias para facilitar sua busca por informações, referências e inspirações.
+Conteúdos organizados por projetos. Atualmente, o <strong>Travel Nomad</strong> está no ar com artigos em 3 idiomas.
 </p>
 
 
 
 <div class="grid-3" id="categorias">
 
+
+<!-- ===== CARD DESTAQUE: TRAVEL NOMAD (ATIVO) ===== -->
+<div class="card-destaque">
+    <div class="card-icone-viagem">
+        <i class="fa-solid fa-plane"></i>
+    </div>
+    <span class="badge-destaque"> ATIVO</span>
+    <h3>Travel Nomad</h3>
+    <p>
+        Blog de viagens com <strong>mais de 15 artigos</strong> em <strong>português, inglês e espanhol</strong>.
+        Roteiros, destinos, gastronomia, transporte e planejamento de viagem.
+    </p>
+    <p style="font-size:.85rem; color: var(--text);">
+        <i class="fa-solid fa-check-circle" style="color: var(--green);"></i>
+        15+ artigos publicados
+        <span class="tag-idomas">🇧🇷 PT</span>
+        <span class="tag-idomas">🇬🇧 EN</span>
+        <span class="tag-idomas">🇪🇸 ES</span>
+    </p>
+    <a href="https://travelnomad.brightnest.blog/" target="_blank" class="btn-visitar">
+        Visitar o blog <i class="fa-solid fa-arrow-right"></i>
+    </a>
+</div>
 
 
 <!-- CARD 1 -->
@@ -757,15 +908,15 @@ Ideias para transformar ambientes, organizar espaços e criar uma casa mais conf
 
 
 <span class="tag">
-Destaque
+Em breve
 </span>
 
 
-<a href="https://homedecor.brightnest.blog" class="link-site">
+<a href="#" class="link-site">
 
-Explorar
+Em construção
 
-<i class="fa-solid fa-arrow-right"></i>
+<i class="fa-solid fa-clock"></i>
 
 </a>
 
@@ -801,23 +952,22 @@ Inspirações para salas, quartos e espaços planejados com estilo, conforto e p
 
 <span class="tag">
 
-Conteúdo
+Em breve
 
 </span>
 
 
 
-<a href="https://homedecor.brightnest.blog/sala-de-estar/" class="link-site">
+<a href="#" class="link-site">
 
-Explorar
+Em construção
 
-<i class="fa-solid fa-arrow-right"></i>
+<i class="fa-solid fa-clock"></i>
 
 </a>
 
 
 </div>
-
 
 
 
@@ -868,8 +1018,6 @@ Em construção
 
 
 
-
-
 <!-- CARD 4 -->
 
 
@@ -915,7 +1063,6 @@ Em construção
 
 
 
-
 <!-- CARD 5 -->
 
 
@@ -956,8 +1103,6 @@ Em construção
 
 
 </div>
-
-
 
 
 
@@ -1018,6 +1163,7 @@ Em construção
 
 
 
+
 <!-- SOBRE -->
 
 
@@ -1058,12 +1204,18 @@ A BrightNest é uma plataforma de conteúdos criada para reunir ideias, informa�
 </p>
 
 
-<p>
+<p><br>
 
 Nosso objetivo é oferecer uma experiência simples e agradável, com conteúdos claros, úteis e desenvolvidos para ajudar pessoas a descobrirem novas possibilidades.
 
 </p>
+<br>
 
+<p>
+
+Atualmente, estamos com o projeto <strong>Travel Nomad</strong> no ar, um blog de viagens com roteiros, destinos e dicas para explorar o mundo.
+
+</p><br>
 
 
 </div>
@@ -1107,6 +1259,142 @@ BN
 
 
 
+
+<!-- CONTATO -->
+
+
+<section class="section" id="contato">
+
+
+<div class="container">
+
+
+<span class="section-label">
+
+<i class="fa-solid fa-envelope"></i>
+
+Contato
+
+</span>
+
+
+<h2 class="section-title">
+
+Entre em contato conosco
+
+</h2>
+
+
+<div class="contato-content">
+
+
+<p class="contato-info">
+
+Estamos disponíveis para dúvidas, parcerias e sugestões.
+
+</p>
+
+
+<p class="contato-email">
+
+<i class="fa-solid fa-envelope" style="color: var(--primary);"></i>
+
+contact@brightnest.blog
+
+</p>
+
+
+<p style="color: var(--text); font-size: .9rem;">
+
+
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- POLÍTICA DE PRIVACIDADE -->
+
+
+<section class="section" id="politica">
+
+
+<div class="container">
+
+
+<span class="section-label">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+Privacidade
+
+</span>
+
+
+<h2 class="section-title">
+
+Política de Privacidade
+
+</h2>
+
+
+<div class="politica-content">
+
+
+<p><strong>Última atualização:</strong> 07 de setembro de 2026</p>
+
+
+<h3>1. Informações que coletamos</h3>
+
+<p>
+A BrightNest pode coletar informações fornecidas voluntariamente pelos usuários, como nome e e-mail ao preencher formulários de contato ou newsletter.
+</p>
+
+
+<h3>2. Uso de Cookies</h3>
+
+<p>
+Utilizamos cookies para melhorar a experiência do usuário, analisar o tráfego e exibir anúncios personalizados. Você pode gerenciar suas preferências de cookies a qualquer momento.
+</p>
+
+
+<h3>3. Anúncios e Parceiros</h3>
+
+<p>
+Este site pode exibir anúncios de terceiros, como o Google AdSense, que utilizam cookies para personalizar os anúncios com base em suas visitas anteriores.
+</p>
+
+
+<h3>4. Segurança</h3>
+
+<p>
+Adotamos medidas para proteger suas informações pessoais contra acesso não autorizado.
+</p>
+
+
+<h3>5. Contato</h3>
+
+<p>
+Para dúvidas sobre esta política, entre em contato: <strong>contato@brightnest.blog</strong>
+</p>
+
+
+</div>
+
+
+</div>
+
+
+</section>
 
 
 
@@ -1184,6 +1472,7 @@ Seus dados estão seguros.
 
 
 
+
 <!-- FOOTER -->
 
 
@@ -1227,41 +1516,33 @@ Conteúdo, ideias e inspiração para todos os momentos.
 
 <h4>
 
-Navegue
+Projetos
 
 </h4>
 
 
-<a href="#">
+<a href="https://travelnomad.brightnest.blog/" target="_blank">
 
-Casa & Decoração
-
-</a>
-
-
-<a href="#">
-
-Tecnologia
+ Travel Nomad
 
 </a>
 
 
 <a href="#">
 
-Estilo de Vida
+ Casa & Decoração
 
 </a>
 
 
 <a href="#">
 
-Novidades
+ Conhecimento
 
 </a>
 
 
 </div>
-
 
 
 
@@ -1277,28 +1558,28 @@ Institucional
 </h4>
 
 
-<a href="/sobre.html">
+<a href="#sobre">
 
 Sobre
 
 </a>
 
 
-<a href="/contato.html">
+<a href="#contato">
 
 Contato
 
 </a>
 
 
-<a href="/politica-privacidade.html">
+<a href="#politica">
 
 Privacidade
 
 </a>
 
 
-<a href="/cookies.html">
+<a href="#politica">
 
 Cookies
 
@@ -1306,8 +1587,6 @@ Cookies
 
 
 </div>
-
-
 
 
 
@@ -1350,7 +1629,6 @@ LinkedIn
 
 
 </div>
-
 
 
 
