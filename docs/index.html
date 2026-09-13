@@ -1,1655 +1,190 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>BrightNest — Conteúdo, ideias e inspiração</title>
-
-<meta name="description" content="BrightNest reúne conteúdos, ideias e inspirações sobre casa, tecnologia, estilo de vida e tendências para transformar sua rotina.">
-
-
+<title>BrightNest — Rede editorial independente</title>
+<meta name="description" content="BrightNest reúne sites editoriais independentes sobre viagens, casa, fé e desenvolvimento pessoal. Conteúdo claro, útil e original.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-
-
-:root{
-
---primary:#b88952;
---primary-dark:#946d3e;
---green:#49665a;
---dark:#18221f;
---text:#4d5753;
---bg:#faf8f5;
---white:#ffffff;
---border:#eee7dd;
-
-}
-
-
-
-*{
-
-margin:0;
-padding:0;
-box-sizing:border-box;
-
-}
-
-
-
-html{
-
-scroll-behavior:smooth;
-
-}
-
-
-
-body{
-
-font-family:'Inter',sans-serif;
-background:var(--bg);
-color:var(--dark);
-line-height:1.6;
-
-}
-
-
-
-a{
-
-text-decoration:none;
-color:inherit;
-
-}
-
-
-
-.container{
-
-max-width:1200px;
-margin:auto;
-padding:0 24px;
-
-}
-
-
-
-
-/* HEADER */
-
-
-.header{
-
-background:rgba(255,255,255,.92);
-backdrop-filter:blur(10px);
-position:sticky;
-top:0;
-z-index:100;
-border-bottom:1px solid rgba(0,0,0,.05);
-
-}
-
-
-
-.header-inner{
-
-height:82px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-
-}
-
-
-
-.logo{
-
-display:flex;
-align-items:center;
-gap:10px;
-font-size:1.7rem;
-font-weight:800;
-
-}
-
-
-
-.logo i{
-
-color:var(--primary);
-font-size:1.8rem;
-
-}
-
-
-
-.logo span{
-
-background:linear-gradient(135deg,var(--primary),var(--green));
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-
-}
-
-
-
-.nav{
-
-display:flex;
-align-items:center;
-gap:28px;
-
-}
-
-
-
-.nav a{
-
-font-size:.95rem;
-font-weight:600;
-color:#343d39;
-transition:.3s;
-
-}
-
-
-
-.nav a:hover{
-
-color:var(--primary);
-
-}
-
-
-
-.btn-outline{
-
-border:2px solid var(--primary);
-padding:9px 22px;
-border-radius:30px;
-
-}
-
-
-
-.btn-outline:hover{
-
-background:var(--primary);
-color:white!important;
-
-}
-
-
-
-
-/* HERO */
-
-
-.hero{
-
-padding:90px 20px 80px;
-text-align:center;
-background:
-radial-gradient(circle at top,#fff 0%,transparent 55%),
-linear-gradient(135deg,#f6efe5,#fff);
-
-border-radius:0 0 50px 50px;
-
-}
-
-
-
-.hero-badge{
-
-display:inline-flex;
-align-items:center;
-gap:8px;
-background:#eee5d8;
-padding:8px 18px;
-border-radius:40px;
-font-size:.8rem;
-font-weight:700;
-color:#695039;
-margin-bottom:25px;
-
-}
-
-
-
-.hero h1{
-
-font-size:4rem;
-line-height:1.08;
-letter-spacing:-1.5px;
-font-weight:800;
-margin-bottom:20px;
-
-}
-
-
-
-.hero h1 em{
-
-font-style:normal;
-color:var(--primary);
-
-}
-
-
-
-.hero p{
-
-max-width:700px;
-margin:auto;
-font-size:1.18rem;
-color:var(--text);
-margin-bottom:35px;
-
-}
-
-
-
-.hero-actions{
-
-display:flex;
-justify-content:center;
-gap:15px;
-flex-wrap:wrap;
-
-}
-
-
-
-.btn-primary{
-
-background:var(--primary);
-color:white;
-padding:15px 38px;
-border-radius:50px;
-font-weight:700;
-transition:.3s;
-
-}
-
-
-
-.btn-primary:hover{
-
-background:var(--primary-dark);
-transform:translateY(-3px);
-
-}
-
-
-
-.btn-secondary{
-
-padding:15px 38px;
-border-radius:50px;
-border:2px solid #d8cfc3;
-font-weight:700;
-transition:.3s;
-
-}
-
-
-
-.btn-secondary:hover{
-
-border-color:var(--primary);
-color:var(--primary);
-
-}
-
-
-
-
-/* SEÇÕES */
-
-
-.section{
-
-padding:80px 0;
-
-}
-
-
-
-.section-label{
-
-text-transform:uppercase;
-font-size:.75rem;
-letter-spacing:2px;
-font-weight:800;
-color:var(--primary);
-
-}
-
-
-
-.section-title{
-
-font-size:2.7rem;
-line-height:1.2;
-letter-spacing:-.5px;
-margin:12px 0;
-
-}
-
-
-
-.section-sub{
-
-max-width:650px;
-color:var(--text);
-font-size:1.1rem;
-
-}
-
-
-
-
-/* CARDS */
-
-
-.grid-3{
-
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:28px;
-margin-top:45px;
-
-}
-
-
-
-.card-site{
-
-background:white;
-padding:32px 28px;
-border-radius:26px;
-border:1px solid var(--border);
-transition:.3s;
-box-shadow:0 10px 30px rgba(0,0,0,.03);
-
-}
-
-
-
-.card-site:hover{
-
-transform:translateY(-8px);
-box-shadow:0 20px 40px rgba(0,0,0,.08);
-
-}
-
-
-
-.card-icon{
-
-width:64px;
-height:64px;
-border-radius:18px;
-display:flex;
-align-items:center;
-justify-content:center;
-background:#f4ede3;
-color:var(--primary);
-font-size:1.7rem;
-margin-bottom:20px;
-
-}
-
-
-
-.card-site h3{
-
-font-size:1.35rem;
-margin-bottom:8px;
-
-}
-
-
-
-.card-site p{
-
-color:var(--text);
-font-size:.95rem;
-margin-bottom:18px;
-
-}
-
-
-
-.tag{
-
-display:inline-block;
-font-size:.7rem;
-font-weight:800;
-text-transform:uppercase;
-background:#edf1ed;
-color:var(--green);
-padding:5px 14px;
-border-radius:30px;
-
-}
-
-
-
-.link-site{
-
-display:flex;
-align-items:center;
-gap:8px;
-margin-top:18px;
-font-weight:700;
-color:var(--primary);
-
-}
-
-
-
-.link-site:hover{
-
-gap:14px;
-
-}
-
-
-/* RESPONSIVO */
-
+:root{--primary:#b88952;--primary-dark:#946d3e;--primary-light:#f4ede3;--green:#49665a;--dark:#18221f;--text:#4d5753;--bg:#faf8f5;--border:#eee7dd;--white:#ffffff;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--dark);line-height:1.7;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}
+.container{max-width:1120px;margin:auto;padding:0 24px;}
+.header{background:rgba(255,255,255,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(0,0,0,.05);}
+.header-inner{height:74px;display:flex;justify-content:space-between;align-items:center;max-width:1120px;margin:auto;padding:0 24px;}
+.logo{font-size:1.5rem;font-weight:900;letter-spacing:-.5px;}
+.logo span{background:linear-gradient(135deg,var(--primary),var(--green));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+.nav{display:flex;align-items:center;gap:22px;}
+.nav a{font-size:.92rem;font-weight:600;color:#343d39;transition:.2s;}
+.nav a:hover{color:var(--primary);}
+.btn-outline{border:2px solid var(--primary);padding:8px 20px;border-radius:30px;}
+.btn-outline:hover{background:var(--primary);color:#fff!important;}
+
+.hero{padding:90px 20px 50px;text-align:center;background:radial-gradient(circle at 50% 0%,#fff 0%,transparent 60%),linear-gradient(135deg,#f7f1e8,#fff);position:relative;overflow:hidden;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(184,137,82,.12);padding:7px 16px;border-radius:40px;font-size:.78rem;font-weight:700;color:var(--primary-dark);margin-bottom:24px;letter-spacing:.3px;text-transform:uppercase;}
+.hero h1{font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;letter-spacing:-1.5px;font-weight:900;margin-bottom:22px;color:var(--dark);}
+.hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--primary),var(--green));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+.hero p{max-width:640px;margin:0 auto;font-size:1.12rem;color:var(--text);}
+
+.grid-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:50px;}
+.card-site{background:var(--white);padding:28px 24px;border-radius:22px;border:1px solid var(--border);transition:.3s;box-shadow:0 6px 20px rgba(0,0,0,.03);display:flex;flex-direction:column;text-align:left;}
+.card-site:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(0,0,0,.08);border-color:var(--primary);}
+.card-icon{width:48px;height:48px;border-radius:14px;background:var(--primary-light);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:16px;font-weight:800;}
+.card-site h3{font-size:1.2rem;margin-bottom:8px;font-weight:800;letter-spacing:-.3px;}
+.card-site p{color:var(--text);font-size:.9rem;margin-bottom:16px;line-height:1.55;flex-grow:1;}
+.tag{display:inline-block;font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:.5px;background:#edf1ed;color:var(--green);padding:4px 12px;border-radius:30px;align-self:flex-start;}
+.link-site{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-weight:700;color:var(--primary);font-size:.88rem;transition:.2s;}
+.link-site:hover{gap:12px;}
+
+.curadoria{margin-top:50px;padding:24px 28px;background:linear-gradient(135deg,var(--primary-light),#fff);border-radius:18px;border:1px solid var(--border);display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+.curadoria-icon{width:46px;height:46px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:800;flex-shrink:0;}
+.curadoria-texto{flex:1;min-width:220px;}
+.curadoria-texto strong{display:block;font-size:1rem;color:var(--dark);font-weight:800;margin-bottom:2px;}
+.curadoria-texto span{font-size:.9rem;color:var(--text);}
+
+.section{padding:70px 0;}
+.section-label{display:inline-block;text-transform:uppercase;font-size:.72rem;letter-spacing:2.4px;font-weight:800;color:var(--primary);margin-bottom:12px;}
+.section-title{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.2;letter-spacing:-.6px;margin-bottom:12px;font-weight:800;}
+.sobre{background:var(--white);border-radius:22px;padding:44px 40px;border:1px solid var(--border);}
+.sobre p{color:var(--text);margin-bottom:16px;font-size:1rem;line-height:1.75;}
+.sobre p:last-child{margin-bottom:0;}
+.sobre strong{color:var(--dark);font-weight:700;}
+
+.footer{background:#18221f;color:#ddd;padding:55px 0 25px;margin-top:60px;}
+.footer-inner{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;max-width:1120px;margin:auto;padding:0 24px;}
+.footer a{display:block;margin:8px 0;color:#bbb;font-size:.9rem;transition:.2s;}
+.footer a:hover{color:#fff;}
+.footer h4{color:white;margin-bottom:14px;font-size:.95rem;font-weight:800;letter-spacing:.3px;text-transform:uppercase;}
+.footer p{color:#999;font-size:.9rem;max-width:280px;}
+.footer-brand{font-size:1.3rem;font-weight:900;color:#fff;margin-bottom:12px;letter-spacing:-.4px;}
+.footer-brand span{background:linear-gradient(135deg,#b88952,#49665a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+.footer-bottom{border-top:1px solid #33403b;margin-top:40px;padding-top:22px;text-align:center;font-size:.85rem;color:#888;}
+
+/* Selo de curadoria no rodapé */
+.footer-curadoria{max-width:1120px;margin:40px auto 0;padding:22px 28px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
+.footer-curadoria-icon{width:42px;height:42px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.1rem;font-weight:800;flex-shrink:0;}
+.footer-curadoria-texto{flex:1;min-width:220px;}
+.footer-curadoria-texto strong{display:block;color:#fff;font-size:.98rem;font-weight:800;margin-bottom:2px;}
+.footer-curadoria-texto span{color:#aaa;font-size:.88rem;}
 
 @media(max-width:768px){
-
-
-.header-inner{
-
-height:auto;
-padding:18px 0;
-flex-direction:column;
-
+  .header-inner{height:auto;padding:14px 20px;flex-direction:column;gap:10px;}
+  .nav{gap:14px;flex-wrap:wrap;justify-content:center;}
+  .hero{padding:55px 15px 35px;}
+  .hero p{font-size:1rem;}
+  .grid-4{margin-top:36px;gap:18px;}
+  .section{padding:50px 0;}
+  .sobre{padding:30px 24px;}
+  .footer-inner{grid-template-columns:1fr;gap:28px;}
+  .curadoria{padding:20px;}
+  .footer-curadoria{padding:18px 20px;}
 }
-
-
-.nav{
-
-gap:16px;
-flex-wrap:wrap;
-justify-content:center;
-
-}
-
-
-.hero{
-
-padding:55px 15px;
-
-}
-
-
-.hero h1{
-
-font-size:2.4rem;
-
-}
-
-
-.hero p{
-
-font-size:1rem;
-
-}
-
-
-.section{
-
-padding:55px 0;
-
-}
-
-
-.section-title{
-
-font-size:2rem;
-
-}
-
-
-}
-
-.sobre{
-background:white;
-border-radius:30px;
-padding:50px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:40px;
-border:1px solid var(--border);
-}
-
-.sobre-texto{
-max-width:650px;
-}
-
-.brand-mark{
-opacity:.95;
-}
-
-.newsletter{
-background:linear-gradient(135deg,#f3eadf,#fff);
-padding:55px 30px;
-border-radius:35px;
-text-align:center;
-}
-
-.newsletter-form{
-display:flex;
-gap:12px;
-justify-content:center;
-flex-wrap:wrap;
-}
-
-.newsletter-form input{
-padding:15px 20px;
-border-radius:30px;
-border:1px solid #ddd;
-min-width:250px;
-}
-
-.newsletter-form button{
-background:var(--primary);
-color:white;
-border:0;
-padding:15px 35px;
-border-radius:30px;
-font-weight:700;
-}
-
-.footer{
-background:#18221f;
-color:#ddd;
-padding:50px 0 25px;
-}
-
-.footer-inner{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-gap:30px;
-}
-
-.footer a{
-display:block;
-margin:8px 0;
-color:#bbb;
-}
-
-.footer h4{
-color:white;
-margin-bottom:15px;
-}
-
-.footer-bottom{
-border-top:1px solid #33403b;
-margin-top:35px;
-padding-top:20px;
-text-align:center;
-}
-
-/* ===== POLÍTICA DE PRIVACIDADE ===== */
-.politica-content {
-    background: white;
-    border-radius: 30px;
-    padding: 50px;
-    border: 1px solid var(--border);
-}
-
-.politica-content h3 {
-    margin-top: 25px;
-    color: var(--primary-dark);
-}
-
-.politica-content p {
-    color: var(--text);
-    margin: 10px 0;
-}
-
-.politica-content ul {
-    color: var(--text);
-    padding-left: 20px;
-    margin: 10px 0;
-}
-
-.politica-content ul li {
-    margin: 5px 0;
-}
-
-/* ===== CONTATO ===== */
-.contato-content {
-    background: white;
-    border-radius: 30px;
-    padding: 50px;
-    border: 1px solid var(--border);
-    text-align: center;
-}
-
-.contato-content .contato-email {
-    font-size: 1.5rem;
-    color: var(--primary);
-    font-weight: 700;
-    margin: 20px 0;
-}
-
-.contato-content .contato-info {
-    color: var(--text);
-    font-size: 1.1rem;
-}
-
-/* ===== CARD DO TRAVEL NOMAD (DESTAQUE) ===== */
-.card-destaque {
-    background: white;
-    padding: 32px 28px;
-    border-radius: 26px;
-    border: 3px solid var(--primary);
-    transition: .3s;
-    box-shadow: 0 10px 30px rgba(0,0,0,.03);
-    position: relative;
-    grid-column: span 2;
-}
-
-.card-destaque:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 20px 40px rgba(0,0,0,.08);
-}
-
-.card-destaque .badge-destaque {
-    display: inline-block;
-    background: var(--primary);
-    color: white;
-    padding: 5px 16px;
-    border-radius: 30px;
-    font-size: .7rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 12px;
-}
-
-.card-destaque .tag-idomas {
-    display: inline-block;
-    background: #edf1ed;
-    color: var(--green);
-    padding: 3px 12px;
-    border-radius: 30px;
-    font-size: .65rem;
-    font-weight: 700;
-    margin-left: 8px;
-}
-
-.card-destaque .card-icone-viagem {
-    width: 64px;
-    height: 64px;
-    border-radius: 18px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--primary);
-    color: white;
-    font-size: 1.7rem;
-    margin-bottom: 20px;
-}
-
-.card-destaque .btn-visitar {
-    display: inline-block;
-    background: var(--primary);
-    color: white;
-    padding: 12px 30px;
-    border-radius: 50px;
-    font-weight: 700;
-    transition: .3s;
-    margin-top: 10px;
-}
-
-.card-destaque .btn-visitar:hover {
-    background: var(--primary-dark);
-    transform: translateY(-2px);
-}
-
-@media(max-width:768px){
-    .card-destaque {
-        grid-column: span 1;
-    }
-    
-    .card-destaque .card-icone-viagem {
-        margin: 0 auto 20px;
-    }
-}
-
 </style>
-
 </head>
-
-
 <body>
 
-
 <header class="header">
-
-<div class="container header-inner">
-
-
-<a href="/" class="logo">
-
-<i class="fa-solid fa-leaf"></i>
-
-<span>BrightNest</span>
-
-</a>
-
-
-<nav class="nav">
-
-<a href="/">Início</a>
-
-<a href="#conteudos">Projetos</a>
-
-<a href="#sobre">Sobre</a>
-
-<a href="#contato">Contato</a>
-
-<a href="#politica" class="btn-outline">Privacidade</a>
-
-
-</nav>
-
-
-</div>
-
+  <div class="header-inner">
+    <a href="index.html" class="logo"><span>BrightNest</span></a>
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="contato.html" class="btn-outline">Contato</a>
+    </nav>
+  </div>
 </header>
 
-
-
 <section class="hero">
+  <div class="container">
+    <div class="hero-badge">Rede editorial independente</div>
+    <h1>Uma rede de sites.<br><em>Um padrão de qualidade.</em></h1>
+    <p>A BrightNest reúne sites editoriais sobre temas práticos do dia a dia. Cada um tem sua própria voz, mas todos seguem o mesmo cuidado com clareza, utilidade e originalidade.</p>
 
+    <div class="grid-4">
+      <div class="card-site">
+        <div class="card-icon">T</div>
+        <h3>Travel Nomad</h3>
+        <p>Roteiros, destinos, gastronomia e dicas práticas para planejar sua viagem.</p>
+        <span class="tag">Viagens</span>
+        <a href="https://travelnomad.brightnest.blog/" class="link-site">Visitar →</a>
+      </div>
 
-<div class="container">
+      <div class="card-site">
+        <div class="card-icon">H</div>
+        <h3>Home Decor</h3>
+        <p>Decoração, organização, reforma e ideias práticas para transformar sua casa.</p>
+        <span class="tag">Casa</span>
+        <a href="https://homedecor.brightnest.blog/" class="link-site">Visitar →</a>
+      </div>
 
+      <div class="card-site">
+        <div class="card-icon">O</div>
+        <h3>Casa da Oração</h3>
+        <p>Orações, salmos e reflexões para fortalecer a fé no dia a dia.</p>
+        <span class="tag">Fé</span>
+        <a href="https://faithlight.brightnest.blog/" class="link-site">Visitar →</a>
+      </div>
 
-<div class="hero-badge">
-
-<i class="fa-solid fa-lightbulb"></i>
-
-Ideias que inspiram
-
-</div>
-
-
-
-<h1>
-
-Conteúdo com <em>propósito</em>.<br>
-
-Inspiração para todos os momentos.
-
-</h1>
-
-
-
-<p>
-
-A BrightNest reúne conteúdos, ideias e informações para ajudar você a descobrir novas possibilidades, aprender e encontrar inspiração para sua rotina.
-
-</p>
-
-
-<div class="hero-actions">
-
-
-<a href="#conteudos" class="btn-primary">
-
-Explorar projetos
-
-</a>
-
-
-<a href="#sobre" class="btn-secondary">
-
-Conhecer a BrightNest
-
-</a>
-
-
-</div>
-
-
-</div>
-
-
-</section>
-
-<!-- CONTEÚDOS / PROJETOS -->
-
-<section class="section" id="conteudos">
-
-<div class="container">
-
-
-<span class="section-label">
-<i class="fa-solid fa-layer-group"></i>
-Nossos projetos
-</span>
-
-
-<h2 class="section-title">
-Explore nossos conteúdos
-</h2>
-
-
-<p class="section-sub">
-Conteúdos organizados por projetos. Atualmente, o <strong>Travel Nomad</strong> está no ar com artigos em 3 idiomas.
-</p>
-
-
-
-<div class="grid-3" id="categorias">
-
-
-<!-- ===== CARD DESTAQUE: TRAVEL NOMAD (ATIVO) ===== -->
-<div class="card-destaque">
-    <div class="card-icone-viagem">
-        <i class="fa-solid fa-plane"></i>
+      <div class="card-site">
+        <div class="card-icon">L</div>
+        <h3>LevelUp</h3>
+        <p>Hábitos, produtividade e desenvolvimento pessoal para evoluir todos os dias.</p>
+        <span class="tag">Desenvolvimento</span>
+        <a href="https://levelup.brightnest.blog/" class="link-site">Visitar →</a>
+      </div>
     </div>
-    <span class="badge-destaque"> ATIVO</span>
-    <h3>Travel Nomad</h3>
-    <p>
-        Blog de viagens com <strong>mais de 15 artigos</strong> em <strong>português, inglês e espanhol</strong>.
-        Roteiros, destinos, gastronomia, transporte e planejamento de viagem.
-    </p>
-    <p style="font-size:.85rem; color: var(--text);">
-        <i class="fa-solid fa-check-circle" style="color: var(--green);"></i>
-        15+ artigos publicados
-        <span class="tag-idomas">🇧🇷 PT</span>
-        <span class="tag-idomas">🇬🇧 EN</span>
-        <span class="tag-idomas">🇪🇸 ES</span>
-    </p>
-    <a href="https://travelnomad.brightnest.blog/" target="_blank" class="btn-visitar">
-        Visitar o blog <i class="fa-solid fa-arrow-right"></i>
-    </a>
-</div>
 
-
-<!-- CARD 1 -->
-
-<div class="card-site">
-
-<div class="card-icon">
-<i class="fa-solid fa-house"></i>
-</div>
-
-
-<h3>Casa & Decoração</h3>
-
-
-<p>
-Ideias para transformar ambientes, organizar espaços e criar uma casa mais confortável e funcional.
-</p>
-
-
-<span class="tag">
-Em breve
-</span>
-
-
-<a href="#" class="link-site">
-
-Em construção
-
-<i class="fa-solid fa-clock"></i>
-
-</a>
-
-
-</div>
-
-
-
-
-
-<!-- CARD 2 -->
-
-
-<div class="card-site">
-
-
-<div class="card-icon">
-
-<i class="fa-solid fa-couch"></i>
-
-</div>
-
-
-<h3>Ambientes</h3>
-
-
-<p>
-
-Inspirações para salas, quartos e espaços planejados com estilo, conforto e personalidade.
-
-</p>
-
-
-<span class="tag">
-
-Em breve
-
-</span>
-
-
-
-<a href="#" class="link-site">
-
-Em construção
-
-<i class="fa-solid fa-clock"></i>
-
-</a>
-
-
-</div>
-
-
-
-
-
-<!-- CARD 3 -->
-
-
-<div class="card-site">
-
-
-<div class="card-icon">
-
-<i class="fa-solid fa-utensils"></i>
-
-</div>
-
-
-<h3>Cozinha</h3>
-
-
-<p>
-
-Organização, decoração e soluções práticas para deixar a cozinha mais bonita e funcional.
-
-</p>
-
-
-<span class="tag">
-
-Em breve
-
-</span>
-
-
-<a href="#" class="link-site">
-
-Em construção
-
-<i class="fa-solid fa-clock"></i>
-
-</a>
-
-
-</div>
-
-
-
-
-
-<!-- CARD 4 -->
-
-
-<div class="card-site">
-
-
-<div class="card-icon">
-
-<i class="fa-solid fa-book-open"></i>
-
-</div>
-
-
-<h3>Conhecimento</h3>
-
-
-<p>
-
-Conteúdos sobre aprendizado, criatividade, leitura e desenvolvimento pessoal.
-
-</p>
-
-
-<span class="tag">
-
-Em breve
-
-</span>
-
-
-<a href="#" class="link-site">
-
-Em construção
-
-<i class="fa-solid fa-clock"></i>
-
-</a>
-
-
-</div>
-
-
-
-
-
-<!-- CARD 5 -->
-
-
-<div class="card-site">
-
-
-<div class="card-icon">
-
-<i class="fa-solid fa-laptop"></i>
-
-</div>
-
-
-<h3>Tecnologia</h3>
-
-
-<p>
-
-Ferramentas, tendências e novidades do universo digital.
-
-</p>
-
-
-<span class="tag">
-
-Em breve
-
-</span>
-
-
-<a href="#" class="link-site">
-
-Em construção
-
-<i class="fa-solid fa-clock"></i>
-
-</a>
-
-
-</div>
-
-
-
-
-
-<!-- CARD 6 -->
-
-
-<div class="card-site">
-
-
-<div class="card-icon">
-
-<i class="fa-solid fa-spa"></i>
-
-</div>
-
-
-<h3>Bem-estar</h3>
-
-
-<p>
-
-Ideias para uma rotina mais equilibrada, leve e inspiradora.
-
-</p>
-
-
-<span class="tag">
-
-Em breve
-
-</span>
-
-
-<a href="#" class="link-site">
-
-Em construção
-
-<i class="fa-solid fa-clock"></i>
-
-</a>
-
-
-</div>
-
-
-
-</div>
-
-</div>
-
+    <div class="curadoria">
+      <div class="curadoria-icon">✓</div>
+      <div class="curadoria-texto">
+        <strong>Curadoria em todos os sites</strong>
+        <span>Cada projeto da rede passa pelo mesmo processo de pesquisa, escrita e revisão antes de ir ao ar.</span>
+      </div>
+    </div>
+  </div>
 </section>
-
-
-
-
-
-
-
-
-<!-- SOBRE -->
-
 
 <section class="section" id="sobre">
-
-
-<div class="container">
-
-
-<div class="sobre">
-
-
-<div class="sobre-texto">
-
-
-<span class="section-label">
-
-<i class="fa-solid fa-seedling"></i>
-
-Quem somos
-
-</span>
-
-
-
-<h2>
-
-BrightNest: conteúdo pensado para inspirar
-
-</h2>
-
-
-
-<p>
-
-A BrightNest é uma plataforma de conteúdo criada para reunir ideias, informações e referências sobre diferentes áreas da vida moderna.
-
-</p>
-
-
-<p><br>
-
-Nosso objetivo é oferecer uma experiência simples e agradável, com conteúdos claros, úteis e desenvolvidos para ajudar pessoas a descobrirem novas possibilidades.
-
-
-</p>
-<br>
-
-<p>
-
-Atualmente, estamos com o projeto <strong>Travel Nomad</strong> no ar, um blog de viagens com roteiros, destinos e dicas para explorar o mundo.
-
-</p><br>
-
-
-</div>
-
-
-
-
-<div class="brand-mark">
-
-
-<svg width="170" height="170" viewBox="0 0 170 170">
-
-<circle cx="85" cy="85" r="80" fill="#b88952"/>
-
-<text x="85" y="105"
-text-anchor="middle"
-font-size="60"
-font-family="Inter"
-font-weight="800"
-fill="#ffffff">
-
-BN
-
-</text>
-
-
-</svg>
-
-
-</div>
-
-
-
-</div>
-
-
-</div>
-
-
+  <div class="container">
+    <div class="sobre">
+      <span class="section-label">Sobre</span>
+      <h2 class="section-title">O que é a BrightNest</h2>
+      <p>A <strong>BrightNest</strong> é uma rede de sites editoriais independentes. Cada um tem seu próprio tema, seu próprio público e seu próprio tom — mas todos compartilham o mesmo compromisso com conteúdo <strong>claro, útil e original</strong>.</p>
+      <p> A rede ainda está em <strong> crescimento</strong> </p>
+    </div>
+  </div>
 </section>
-
-
-
-
-<!-- CONTATO -->
-
-
-<section class="section" id="contato">
-
-
-<div class="container">
-
-
-<span class="section-label">
-
-<i class="fa-solid fa-envelope"></i>
-
-Contato
-
-</span>
-
-
-<h2 class="section-title">
-
-Entre em contato conosco
-
-</h2>
-
-
-<div class="contato-content">
-
-
-<p class="contato-info">
-
-Estamos disponíveis para dúvidas, parcerias e sugestões.
-
-</p>
-
-
-<p class="contato-email">
-
-<i class="fa-solid fa-envelope" style="color: var(--primary);"></i>
-
-contact@brightnest.blog
-
-</p>
-
-
-<p style="color: var(--text); font-size: .9rem;">
-
-
-
-</p>
-
-
-</div>
-
-
-</div>
-
-
-</section>
-
-
-
-
-<!-- POLÍTICA DE PRIVACIDADE -->
-
-
-<section class="section" id="politica">
-
-
-<div class="container">
-
-
-<span class="section-label">
-
-<i class="fa-solid fa-shield-halved"></i>
-
-Privacidade
-
-</span>
-
-
-<h2 class="section-title">
-
-Política de Privacidade
-
-</h2>
-
-
-<div class="politica-content">
-
-
-<p><strong>Última atualização:</strong> 07 de setembro de 2026</p>
-
-
-<h3>1. Informações que coletamos</h3>
-
-<p>
-A BrightNest pode coletar informações fornecidas voluntariamente pelos usuários, como nome e e-mail ao preencher formulários de contato ou newsletter.
-</p>
-
-
-<h3>2. Uso de Cookies</h3>
-
-<p>
-Utilizamos cookies para melhorar a experiência do usuário, analisar o tráfego e exibir anúncios personalizados. Você pode gerenciar suas preferências de cookies a qualquer momento.
-</p>
-
-
-<h3>3. Anúncios e Parceiros</h3>
-
-<p>
-Este site pode exibir anúncios de terceiros, como o Google AdSense, que utilizam cookies para personalizar os anúncios com base em suas visitas anteriores.
-</p>
-
-
-<h3>4. Segurança</h3>
-
-<p>
-Adotamos medidas para proteger suas informações pessoais contra acesso não autorizado.
-</p>
-
-
-<h3>5. Contato</h3>
-
-<p>
-Para dúvidas sobre esta política, entre em contato: <strong>contato@brightnest.blog</strong>
-</p>
-
-
-</div>
-
-
-</div>
-
-
-</section>
-
-
-
-<!-- NEWSLETTER -->
-
-
-<section class="section" id="newsletter">
-
-
-<div class="container">
-
-
-<div class="newsletter">
-
-
-<h2>
-
-<i class="fa-solid fa-envelope"></i>
-
-Receba novidades
-
-</h2>
-
-
-<p>
-
-Receba conteúdos selecionados, ideias e inspirações diretamente no seu e-mail.
-
-</p>
-
-
-
-<form class="newsletter-form">
-
-
-<input 
-type="email"
-placeholder="Seu melhor e-mail"
-required
->
-
-
-<button type="submit">
-
-Assinar
-
-</button>
-
-
-</form>
-
-
-
-<p style="font-size:.8rem;margin-top:15px">
-
-<i class="fa-solid fa-lock"></i>
-
-Seus dados estão seguros.
-
-</p>
-
-
-
-</div>
-
-
-</div>
-
-
-</section>
-
-
-
-
-
-
-
-
-<!-- FOOTER -->
-
 
 <footer class="footer">
-
-
-<div class="container">
-
-
-<div class="footer-inner">
-
-
-
-<div class="footer-col">
-
-
-<h4>
-
-<i class="fa-solid fa-leaf"></i>
-
-BrightNest
-
-</h4>
-
-
-<p>
-
-Conteúdo, ideias e inspiração para todos os momentos.
-
-</p>
-
-
-</div>
-
-
-
-
-
-<div class="footer-col">
-
-
-<h4>
-
-Projetos
-
-</h4>
-
-
-<a href="https://travelnomad.brightnest.blog/" target="_blank">
-
- Travel Nomad
-
-</a>
-
-
-<a href="#">
-
- Casa & Decoração
-
-</a>
-
-
-<a href="#">
-
- Conhecimento
-
-</a>
-
-
-</div>
-
-
-
-
-
-<div class="footer-col">
-
-
-<h4>
-
-Institucional
-
-</h4>
-
-
-<a href="#sobre">
-
-Sobre
-
-</a>
-
-
-<a href="#contato">
-
-Contato
-
-</a>
-
-
-<a href="#politica">
-
-Privacidade
-
-</a>
-
-
-<a href="#politica">
-
-Cookies
-
-</a>
-
-
-</div>
-
-
-
-
-
-<div class="footer-col">
-
-
-<h4>
-
-Redes
-
-</h4>
-
-
-<a href="#">
-
-Instagram
-
-</a>
-
-
-<a href="#">
-
-Facebook
-
-</a>
-
-
-<a href="#">
-
-LinkedIn
-
-</a>
-
-
-</div>
-
-
-
-
-</div>
-
-
-
-
-<div class="footer-bottom">
-
-© 2026 BrightNest. Todos os direitos reservados.
-
-</div>
-
-
-
-</div>
-
-
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand"><span>BrightNest</span></div>
+      <p>Rede de sites editoriais independentes. Conteúdo claro, útil e original sobre temas práticos do dia a dia.</p>
+    </div>
+    <div>
+      <h4>Sites</h4>
+      <a href="https://travelnomad.brightnest.blog/">Travel Nomad</a>
+      <a href="https://homedecor.brightnest.blog/">Home Decor</a>
+      <a href="https://faithlight.brightnest.blog/">Casa da Oração</a>
+      <a href="https://levelup.brightnest.blog/">LevelUp</a>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+      <a href="politica-privacidade.html">Privacidade</a>
+      <a href="termos.html">Termos de Uso</a>
+    </div>
+  </div>
+
+  
+
+  <div class="footer-bottom">© 2026 BrightNest. Todos os direitos reservados.</div>
 </footer>
 
-
-
-
 </body>
-
 </html>
