@@ -35,25 +35,19 @@ a{text-decoration:none;color:inherit;}
 img{max-width:100%;display:block;}
 .container{max-width:1180px;margin:auto;padding:0 24px;}
 
-/* ============ HEADER ============ */
-.top-strip{background:var(--dark);color:#b8c4d1;font-size:.82rem;padding:8px 0;text-align:center;}
-.top-strip strong{color:#fff;}
-.top-strip a{color:var(--primary);font-weight:700;}
-
+/* HEADER */
 .header{background:rgba(255,255,255,.98);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(0,0,0,.05);box-shadow:0 2px 12px rgba(0,0,0,.03);}
 .header-inner{height:76px;display:flex;justify-content:space-between;align-items:center;max-width:1180px;margin:auto;padding:0 24px;}
-.logo{font-size:1.55rem;font-weight:900;letter-spacing:-.6px;display:flex;align-items:center;gap:8px;}
-.logo-mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--primary),var(--green));display:flex;align-items:center;justify-content:center;color:#fff;font-size:.95rem;font-weight:900;}
-.logo span{background:linear-gradient(135deg,var(--primary),var(--green));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.5rem;font-weight:900;letter-spacing:-.6px;}
+.logo svg{width:34px;height:34px;flex-shrink:0;}
+.logo-text{background:linear-gradient(135deg,var(--primary),var(--green));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
 .nav{display:flex;align-items:center;gap:22px;}
 .nav a{font-size:.92rem;font-weight:600;color:#343d39;transition:.2s;}
 .nav a:hover{color:var(--primary);}
 .nav-cta{border:2px solid var(--primary);padding:8px 20px;border-radius:30px;color:var(--primary-dark);font-weight:700;}
 .nav-cta:hover{background:var(--primary);color:#fff!important;}
-.search-btn{background:transparent;border:none;font-size:1.1rem;color:#343d39;cursor:pointer;padding:6px;}
-.search-btn:hover{color:var(--primary);}
 
-/* ============ HERO SLIDER ============ */
+/* HERO SLIDER */
 .hero-slider{position:relative;height:520px;overflow:hidden;background:#000;}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease;background-size:cover;background-position:center;}
 .slide.active{opacity:1;}
@@ -72,7 +66,7 @@ img{max-width:100%;display:block;}
 .slider-arrows button{pointer-events:auto;width:46px;height:46px;border-radius:50%;border:none;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);color:#fff;font-size:1.2rem;cursor:pointer;transition:.2s;}
 .slider-arrows button:hover{background:var(--primary);}
 
-/* ============ FAIXA DE CATEGORIAS ============ */
+/* FAIXA CATEGORIAS */
 .cat-bar{background:var(--white);border-bottom:1px solid var(--border);padding:14px 0;overflow-x:auto;}
 .cat-bar-inner{display:flex;gap:10px;max-width:1180px;margin:auto;padding:0 24px;min-width:max-content;}
 .cat-chip{display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border-radius:30px;font-size:.82rem;font-weight:700;color:#343d39;border:1px solid var(--border);transition:.2s;white-space:nowrap;}
@@ -81,7 +75,7 @@ img{max-width:100%;display:block;}
 .dot-travel{background:var(--travel);} .dot-home{background:var(--home);} .dot-games{background:var(--games);}
 .dot-faith{background:var(--faith);} .dot-pet{background:var(--pet);} .dot-career{background:var(--career);} .dot-business{background:var(--business);}
 
-/* ============ SEÇÕES ============ */
+/* SEÇÕES */
 .section{padding:60px 0;}
 .section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:32px;flex-wrap:wrap;gap:14px;}
 .section-head .left{max-width:640px;}
@@ -92,7 +86,7 @@ img{max-width:100%;display:block;}
 .section-link{font-size:.88rem;font-weight:800;color:var(--primary-dark);display:inline-flex;align-items:center;gap:6px;transition:.2s;}
 .section-link:hover{gap:12px;}
 
-/* ============ DESTAQUE PRINCIPAL ============ */
+/* DESTAQUE */
 .feature-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;}
 .feature-hero{position:relative;border-radius:22px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;background:#000;}
 .feature-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75;transition:transform .6s ease;}
@@ -115,7 +109,7 @@ img{max-width:100%;display:block;}
 .feature-mini-content h4{font-size:1rem;font-weight:800;line-height:1.3;margin-bottom:6px;}
 .feature-mini-content .read{font-size:.82rem;font-weight:700;color:var(--text-light);}
 
-/* ============ GRID DE ARTIGOS ============ */
+/* GRID ARTIGOS */
 .articles-layout{display:grid;grid-template-columns:2fr 1fr;gap:40px;}
 .articles-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
 .article-card{background:var(--white);border-radius:20px;overflow:hidden;border:1px solid var(--border);transition:.3s;display:flex;flex-direction:column;}
@@ -131,7 +125,7 @@ img{max-width:100%;display:block;}
 .article-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--text-light);border-top:1px solid var(--border);padding-top:14px;margin-top:auto;}
 .article-meta .read-more{font-weight:800;color:var(--primary-dark);}
 
-/* ============ SIDEBAR ============ */
+/* SIDEBAR */
 .sidebar{display:flex;flex-direction:column;gap:26px;}
 .widget{background:var(--white);border-radius:20px;padding:26px;border:1px solid var(--border);}
 .widget-title{font-size:1rem;font-weight:900;letter-spacing:-.3px;margin-bottom:18px;padding-bottom:14px;border-bottom:2px solid var(--primary);display:flex;align-items:center;gap:10px;}
@@ -149,7 +143,7 @@ img{max-width:100%;display:block;}
 .newsletter-widget button{width:100%;background:var(--primary);color:#fff;border:none;padding:12px;border-radius:30px;font-weight:800;font-size:.9rem;cursor:pointer;transition:.2s;font-family:inherit;}
 .newsletter-widget button:hover{background:var(--primary-dark);}
 
-/* ============ SEÇÃO POR NICHO ============ */
+/* NICHO */
 .niche-section{padding:56px 0;border-top:1px solid var(--border);}
 .niche-section:first-of-type{border-top:none;}
 .niche-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px;}
@@ -163,7 +157,7 @@ img{max-width:100%;display:block;}
 .niche-card-body h4 a:hover{color:var(--primary);}
 .niche-card-body span{font-size:.75rem;color:var(--text-light);font-weight:600;}
 
-/* ============ NEWSLETTER GRANDE ============ */
+/* NEWSLETTER BIG */
 .newsletter-big{background:linear-gradient(135deg,var(--primary-light),#fff);border-radius:26px;padding:56px 44px;text-align:center;border:1px solid var(--border);}
 .newsletter-big h3{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:900;letter-spacing:-.6px;margin-bottom:12px;}
 .newsletter-big p{color:var(--text);max-width:520px;margin:0 auto 26px;font-size:1rem;}
@@ -172,23 +166,24 @@ img{max-width:100%;display:block;}
 .newsletter-big button{background:var(--dark);color:#fff;border:none;padding:15px 36px;border-radius:40px;font-weight:800;font-size:.95rem;cursor:pointer;transition:.2s;font-family:inherit;}
 .newsletter-big button:hover{background:var(--primary);}
 
-/* ============ SOBRE ============ */
+/* SOBRE */
 .sobre-box{background:var(--white);border-radius:24px;padding:48px 44px;border:1px solid var(--border);display:grid;grid-template-columns:1fr 1.4fr;gap:44px;align-items:center;}
 .sobre-box h2{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:900;letter-spacing:-.6px;margin-bottom:16px;line-height:1.2;}
 .sobre-box p{color:var(--text);margin-bottom:14px;font-size:.98rem;line-height:1.75;}
 .sobre-box p:last-child{margin-bottom:0;}
 .sobre-box strong{color:var(--dark);font-weight:700;}
-.sobre-icon-big{width:100%;aspect-ratio:1;max-width:280px;border-radius:24px;background:linear-gradient(135deg,var(--primary),var(--green));display:flex;align-items:center;justify-content:center;color:#fff;font-size:5rem;font-weight:900;margin:0 auto;}
+.sobre-icon-big{width:100%;aspect-ratio:1;max-width:280px;border-radius:24px;background:linear-gradient(135deg,var(--primary),var(--green));display:flex;align-items:center;justify-content:center;margin:0 auto;padding:40px;}
+.sobre-icon-big svg{width:100%;height:100%;}
 .sobre-stats{display:flex;gap:26px;margin-top:22px;flex-wrap:wrap;}
 .sobre-stats div{text-align:left;}
 .sobre-stats strong{display:block;font-size:1.6rem;font-weight:900;color:var(--primary);line-height:1;letter-spacing:-1px;}
 .sobre-stats span{font-size:.82rem;color:var(--text-light);font-weight:600;}
 
-/* ============ FOOTER ============ */
+/* FOOTER */
 .footer{background:var(--dark);color:#ddd;padding:60px 0 0;margin-top:60px;}
 .footer-inner{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;max-width:1180px;margin:auto;padding:0 24px;}
-.footer-brand{font-size:1.4rem;font-weight:900;color:#fff;margin-bottom:14px;display:flex;align-items:center;gap:8px;letter-spacing:-.4px;}
-.footer-brand .logo-mark{width:30px;height:30px;font-size:.85rem;}
+.footer-brand{display:flex;align-items:center;gap:10px;font-size:1.4rem;font-weight:900;color:#fff;margin-bottom:14px;letter-spacing:-.4px;}
+.footer-brand svg{width:30px;height:30px;flex-shrink:0;}
 .footer-brand span{background:linear-gradient(135deg,#d4a978,#6d8a7c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
 .footer p{color:#999;font-size:.88rem;line-height:1.7;max-width:300px;}
 .footer h4{color:#fff;margin-bottom:16px;font-size:.85rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;}
@@ -198,10 +193,8 @@ img{max-width:100%;display:block;}
 .footer-socials a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;margin:0;font-size:.9rem;color:#ccc;transition:.2s;}
 .footer-socials a:hover{background:var(--primary);color:#fff;}
 .footer-bottom{border-top:1px solid #2a3a35;margin-top:44px;padding:24px 24px;text-align:center;font-size:.82rem;color:#888;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;max-width:1180px;margin-left:auto;margin-right:auto;}
-.footer-bottom a{display:inline;margin:0;color:#aaa;font-size:.82rem;}
-.footer-bottom a:hover{color:var(--primary);}
 
-/* ============ COOKIE BAR ============ */
+/* COOKIE */
 .cookie-bar{position:fixed;bottom:0;left:0;right:0;background:#0a1220;color:#fff;padding:18px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;box-shadow:0 -8px 30px rgba(0,0,0,.35);z-index:999;border-top:3px solid var(--primary);transition:transform .4s ease;}
 .cookie-bar.hidden{transform:translateY(120%);}
 .cookie-bar p{margin:0;flex:1;min-width:280px;font-size:.88rem;color:#d0d8df;display:flex;align-items:center;gap:10px;}
@@ -214,7 +207,6 @@ img{max-width:100%;display:block;}
 .cookie-btn.close{background:transparent;color:#b8c4d1;border:1px solid #34445c;}
 .cookie-btn.close:hover{background:rgba(255,255,255,.08);color:#fff;}
 
-/* ============ RESPONSIVO ============ */
 @media(max-width:1024px){
   .articles-layout{grid-template-columns:1fr;}
   .sidebar{flex-direction:row;flex-wrap:wrap;}
@@ -223,7 +215,7 @@ img{max-width:100%;display:block;}
 @media(max-width:900px){
   .feature-layout{grid-template-columns:1fr;}
   .sobre-box{grid-template-columns:1fr;padding:36px 28px;}
-  .sobre-icon-big{max-width:200px;font-size:4rem;}
+  .sobre-icon-big{max-width:200px;padding:30px;}
   .footer-inner{grid-template-columns:1fr 1fr;}
   .niche-grid{grid-template-columns:1fr 1fr;}
 }
@@ -255,19 +247,23 @@ img{max-width:100%;display:block;}
 </head>
 <body>
 
-<!-- TOP STRIP -->
-<div class="top-strip">
-  <div class="container">
-    ✨ Novo: artigos sobre <strong>Carreira</strong> e <strong>Negócios</strong> já estão no ar. <a href="#carreira">Ver agora →</a>
-  </div>
-</div>
-
-<!-- HEADER -->
+<!-- HEADER com SVG logo -->
 <header class="header">
   <div class="header-inner">
     <a href="index.html" class="logo">
-      <span class="logo-mark">B</span>
-      <span>BrightNest</span>
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#b88952"/>
+            <stop offset="100%" stop-color="#49665a"/>
+          </linearGradient>
+        </defs>
+        <circle cx="32" cy="32" r="30" fill="url(#lg)"/>
+        <path d="M18 40 Q22 22 38 20 Q50 22 46 40 Z" fill="#fff" opacity=".92"/>
+        <path d="M22 40 Q24 30 32 28 Q40 30 42 40 Z" fill="#b88952"/>
+        <circle cx="32" cy="44" r="2.4" fill="#fff"/>
+      </svg>
+      <span class="logo-text">BrightNest</span>
     </a>
     <nav class="nav">
       <a href="#destaques">Destaques</a>
@@ -287,7 +283,7 @@ img{max-width:100%;display:block;}
       <span class="cat-tag">✈ Viagens</span>
       <h1>Roteiro de 7 dias na Argentina: o que ver, onde comer e quanto custa</h1>
       <p>Um guia completo, dia a dia, para conhecer Buenos Aires, Mendoza e Bariloche sem estourar o orçamento.</p>
-      <a href="#viagens" class="btn-read">Ler artigo completo →</a>
+      <a href="artigo.html" class="btn-read">Ler artigo completo →</a>
     </div>
   </div>
   <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600&q=80');">
@@ -295,7 +291,7 @@ img{max-width:100%;display:block;}
       <span class="cat-tag">🏠 Casa</span>
       <h1>Quanto custa reformar um banheiro em 2026? Guia com valores reais</h1>
       <p>Mão de obra, materiais, prazos e o que ninguém te conta antes de começar a obra.</p>
-      <a href="#casa" class="btn-read">Ler artigo completo →</a>
+      <a href="artigo.html" class="btn-read">Ler artigo completo →</a>
     </div>
   </div>
   <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600&q=80');">
@@ -303,7 +299,7 @@ img{max-width:100%;display:block;}
       <span class="cat-tag">🎮 Games</span>
       <h1>15 jogos grátis para PC que merecem uma chance em 2026</h1>
       <p>Selecionamos títulos gratuitos que entregam diversão de verdade, sem pedir nada em troca.</p>
-      <a href="#games" class="btn-read">Ler artigo completo →</a>
+      <a href="artigo.html" class="btn-read">Ler artigo completo →</a>
     </div>
   </div>
 
@@ -319,7 +315,7 @@ img{max-width:100%;display:block;}
   </div>
 </section>
 
-<!-- FAIXA DE CATEGORIAS -->
+<!-- CATEGORIAS -->
 <div class="cat-bar">
   <div class="cat-bar-inner">
     <a href="#viagens" class="cat-chip"><span class="dot dot-travel"></span> Viagens</a>
@@ -345,8 +341,7 @@ img{max-width:100%;display:block;}
     </div>
 
     <div class="feature-layout">
-      <!-- DESTAQUE GRANDE -->
-      <a href="#viagens" class="feature-hero">
+      <a href="artigo.html" class="feature-hero">
         <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&q=80" alt="Viagem">
         <div class="feature-hero-content">
           <div class="meta">✈ Viagens · 8 min de leitura</div>
@@ -356,9 +351,8 @@ img{max-width:100%;display:block;}
         </div>
       </a>
 
-      <!-- LATERAIS -->
       <div class="feature-side">
-        <a href="#casa" class="feature-mini">
+        <a href="artigo.html" class="feature-mini">
           <div class="feature-mini-img">
             <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=400&q=80" alt="Reforma">
           </div>
@@ -369,7 +363,7 @@ img{max-width:100%;display:block;}
           </div>
         </a>
 
-        <a href="#games" class="feature-mini">
+        <a href="artigo.html" class="feature-mini">
           <div class="feature-mini-img">
             <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&q=80" alt="Games">
           </div>
@@ -380,7 +374,7 @@ img{max-width:100%;display:block;}
           </div>
         </a>
 
-        <a href="#carreira" class="feature-mini">
+        <a href="artigo.html" class="feature-mini">
           <div class="feature-mini-img">
             <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=400&q=80" alt="Carreira">
           </div>
@@ -399,7 +393,6 @@ img{max-width:100%;display:block;}
 <section class="section" style="background:#f5f1ea;">
   <div class="container">
     <div class="articles-layout">
-      <!-- ARTIGOS -->
       <div>
         <div class="section-head">
           <div class="left">
@@ -415,11 +408,11 @@ img{max-width:100%;display:block;}
               <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=600&q=80" alt="Pet">
             </div>
             <div class="article-body">
-              <h3><a href="#pet">Como adaptar seu apartamento para ter um cachorro</a></h3>
+              <h3><a href="artigo.html">Como adaptar seu apartamento para ter um cachorro</a></h3>
               <p>Espaço, rotina e cuidados essenciais para quem mora em apartamento e quer um pet.</p>
               <div class="article-meta">
                 <span>5 min de leitura</span>
-                <a href="#pet" class="read-more">Ler →</a>
+                <a href="artigo.html" class="read-more">Ler →</a>
               </div>
             </div>
           </article>
@@ -430,11 +423,11 @@ img{max-width:100%;display:block;}
               <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=600&q=80" alt="Negócios">
             </div>
             <div class="article-body">
-              <h3><a href="#negocios">Como começar um negócio online com pouco dinheiro</a></h3>
+              <h3><a href="artigo.html">Como começar um negócio online com pouco dinheiro</a></h3>
               <p>Um passo a passo realista para tirar sua ideia do papel sem investir muito.</p>
               <div class="article-meta">
                 <span>9 min de leitura</span>
-                <a href="#negocios" class="read-more">Ler →</a>
+                <a href="artigo.html" class="read-more">Ler →</a>
               </div>
             </div>
           </article>
@@ -445,11 +438,11 @@ img{max-width:100%;display:block;}
               <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?w=600&q=80" alt="Fé">
             </div>
             <div class="article-body">
-              <h3><a href="#fe">Orações para começar o dia com propósito</a></h3>
+              <h3><a href="artigo.html">Orações para começar o dia com propósito</a></h3>
               <p>Seleção de orações curtas para manhãs corridas, com reflexões práticas.</p>
               <div class="article-meta">
                 <span>4 min de leitura</span>
-                <a href="#fe" class="read-more">Ler →</a>
+                <a href="artigo.html" class="read-more">Ler →</a>
               </div>
             </div>
           </article>
@@ -460,18 +453,17 @@ img{max-width:100%;display:block;}
               <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600&q=80" alt="Carreira">
             </div>
             <div class="article-body">
-              <h3><a href="#carreira">Como se preparar para uma entrevista de emprego em 2026</a></h3>
+              <h3><a href="artigo.html">Como se preparar para uma entrevista de emprego em 2026</a></h3>
               <p>O que os recrutadores realmente avaliam e como se destacar na conversa.</p>
               <div class="article-meta">
                 <span>6 min de leitura</span>
-                <a href="#carreira" class="read-more">Ler →</a>
+                <a href="artigo.html" class="read-more">Ler →</a>
               </div>
             </div>
           </article>
         </div>
       </div>
 
-      <!-- SIDEBAR -->
       <aside class="sidebar">
         <div class="widget">
           <div class="widget-title"><span>🔥</span> Mais lidos da semana</div>
@@ -479,35 +471,35 @@ img{max-width:100%;display:block;}
             <div class="popular-item">
               <div class="popular-num">01</div>
               <div class="popular-content">
-                <h4><a href="#viagens">Roteiro de 7 dias na Argentina</a></h4>
+                <h4><a href="artigo.html">Roteiro de 7 dias na Argentina</a></h4>
                 <span>Viagens</span>
               </div>
             </div>
             <div class="popular-item">
               <div class="popular-num">02</div>
               <div class="popular-content">
-                <h4><a href="#casa">Quanto custa reformar um banheiro</a></h4>
+                <h4><a href="artigo.html">Quanto custa reformar um banheiro</a></h4>
                 <span>Casa</span>
               </div>
             </div>
             <div class="popular-item">
               <div class="popular-num">03</div>
               <div class="popular-content">
-                <h4><a href="#games">15 jogos grátis para PC</a></h4>
+                <h4><a href="artigo.html">15 jogos grátis para PC</a></h4>
                 <span>Games</span>
               </div>
             </div>
             <div class="popular-item">
               <div class="popular-num">04</div>
               <div class="popular-content">
-                <h4><a href="#negocios">Como começar um negócio online</a></h4>
+                <h4><a href="artigo.html">Como começar um negócio online</a></h4>
                 <span>Negócios</span>
               </div>
             </div>
             <div class="popular-item">
               <div class="popular-num">05</div>
               <div class="popular-content">
-                <h4><a href="#carreira">Como negociar salário em 2026</a></h4>
+                <h4><a href="artigo.html">Como negociar salário em 2026</a></h4>
                 <span>Carreira</span>
               </div>
             </div>
@@ -527,7 +519,7 @@ img{max-width:100%;display:block;}
   </div>
 </section>
 
-<!-- SEÇÃO VIAGENS -->
+<!-- VIAGENS -->
 <section class="niche-section" id="viagens">
   <div class="container">
     <div class="section-head">
@@ -539,21 +531,21 @@ img{max-width:100%;display:block;}
       <a href="https://travelnomad.brightnest.blog/pt/" class="section-link">Ver tudo →</a>
     </div>
     <div class="niche-grid">
-      <a href="https://travelnomad.brightnest.blog/pt/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&q=80" alt="Viagem"></div>
         <div class="niche-card-body">
           <h4>Roteiro de 7 Dias na Argentina</h4>
           <span>8 min de leitura</span>
         </div>
       </a>
-      <a href="https://travelnomad.brightnest.blog/pt/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="Viagem"></div>
         <div class="niche-card-body">
           <h4>Onde Ficar em Lisboa: Melhores Bairros</h4>
           <span>6 min de leitura</span>
         </div>
       </a>
-      <a href="https://travelnomad.brightnest.blog/pt/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=600&q=80" alt="Viagem"></div>
         <div class="niche-card-body">
           <h4>Uber no Mundo: Como Funciona em Cada País</h4>
@@ -564,7 +556,7 @@ img{max-width:100%;display:block;}
   </div>
 </section>
 
-<!-- SEÇÃO CASA -->
+<!-- CASA -->
 <section class="niche-section" id="casa">
   <div class="container">
     <div class="section-head">
@@ -576,21 +568,21 @@ img{max-width:100%;display:block;}
       <a href="https://homedecor.brightnest.blog/pt/" class="section-link">Ver tudo →</a>
     </div>
     <div class="niche-grid">
-      <a href="https://homedecor.brightnest.blog/pt/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=600&q=80" alt="Casa"></div>
         <div class="niche-card-body">
           <h4>Quanto Custa Reformar um Banheiro em 2026?</h4>
           <span>6 min de leitura</span>
         </div>
       </a>
-      <a href="https://homedecor.brightnest.blog/pt/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Casa"></div>
         <div class="niche-card-body">
           <h4>Como Limpar Janelas Sem Deixar Marcas</h4>
           <span>4 min de leitura</span>
         </div>
       </a>
-      <a href="https://homedecor.brightnest.blog/pt/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=600&q=80" alt="Casa"></div>
         <div class="niche-card-body">
           <h4>Sofá de Tecido ou Couro? Qual Dura Mais</h4>
@@ -601,7 +593,7 @@ img{max-width:100%;display:block;}
   </div>
 </section>
 
-<!-- SEÇÃO GAMES -->
+<!-- GAMES -->
 <section class="niche-section" id="games">
   <div class="container">
     <div class="section-head">
@@ -613,21 +605,21 @@ img{max-width:100%;display:block;}
       <a href="https://levelup.brightnest.blog/pt/" class="section-link">Ver tudo →</a>
     </div>
     <div class="niche-grid">
-      <a href="https://levelup.brightnest.blog/pt/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&q=80" alt="Games"></div>
         <div class="niche-card-body">
           <h4>15 Jogos Grátis para PC que Merecem uma Chance</h4>
           <span>5 min de leitura</span>
         </div>
       </a>
-      <a href="https://levelup.brightnest.blog/pt/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=600&q=80" alt="Games"></div>
         <div class="niche-card-body">
           <h4>Por que os Games Estão Tão Caros?</h4>
           <span>6 min de leitura</span>
         </div>
       </a>
-      <a href="https://levelup.brightnest.blog/pt/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=600&q=80" alt="Games"></div>
         <div class="niche-card-body">
           <h4>Como Montar um Setup Gamer Bonito</h4>
@@ -638,7 +630,7 @@ img{max-width:100%;display:block;}
   </div>
 </section>
 
-<!-- SEÇÃO FÉ -->
+<!-- FÉ -->
 <section class="niche-section" id="fe">
   <div class="container">
     <div class="section-head">
@@ -650,21 +642,21 @@ img{max-width:100%;display:block;}
       <a href="https://faithlight.brightnest.blog/" class="section-link">Ver tudo →</a>
     </div>
     <div class="niche-grid">
-      <a href="https://faithlight.brightnest.blog/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?w=600&q=80" alt="Fé"></div>
         <div class="niche-card-body">
           <h4>Orações para Começar o Dia com Propósito</h4>
           <span>4 min de leitura</span>
         </div>
       </a>
-      <a href="https://faithlight.brightnest.blog/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1445445290350-fe1b4b1b6b7c?w=600&q=80" alt="Fé"></div>
         <div class="niche-card-body">
           <h4>Salmos para Momentos Difíceis</h4>
           <span>5 min de leitura</span>
         </div>
       </a>
-      <a href="https://faithlight.brightnest.blog/" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=600&q=80" alt="Fé"></div>
         <div class="niche-card-body">
           <h4>Como Manter a Fé na Rotina Corrida</h4>
@@ -675,7 +667,7 @@ img{max-width:100%;display:block;}
   </div>
 </section>
 
-<!-- SEÇÃO PET -->
+<!-- PET -->
 <section class="niche-section" id="pet">
   <div class="container">
     <div class="section-head">
@@ -687,21 +679,21 @@ img{max-width:100%;display:block;}
       <a href="#" class="section-link">Ver tudo →</a>
     </div>
     <div class="niche-grid">
-      <a href="#" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=600&q=80" alt="Pet"></div>
         <div class="niche-card-body">
           <h4>Como Adaptar seu Apartamento para ter um Cachorro</h4>
           <span>5 min de leitura</span>
         </div>
       </a>
-      <a href="#" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=80" alt="Pet"></div>
         <div class="niche-card-body">
           <h4>Melhores Raças para Quem Mora em Apartamento</h4>
           <span>6 min de leitura</span>
         </div>
       </a>
-      <a href="#" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600&q=80" alt="Pet"></div>
         <div class="niche-card-body">
           <h4>Alimentação Natural para Cães: Vale a Pena?</h4>
@@ -712,7 +704,7 @@ img{max-width:100%;display:block;}
   </div>
 </section>
 
-<!-- SEÇÃO CARREIRA -->
+<!-- CARREIRA -->
 <section class="niche-section" id="carreira">
   <div class="container">
     <div class="section-head">
@@ -724,22 +716,22 @@ img{max-width:100%;display:block;}
       <a href="#" class="section-link">Ver tudo →</a>
     </div>
     <div class="niche-grid">
-      <a href="#" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&q=80" alt="Carreira"></div>
         <div class="niche-card-body">
           <h4>Como Negociar Salário em 2026 sem Perder a Proposta</h4>
           <span>7 min de leitura</span>
         </div>
       </a>
-      <a href="#" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600&q=80" alt="Carreira"></div>
         <div class="niche-card-body">
           <h4>Como se Preparar para uma Entrevista de Emprego</h4>
           <span>6 min de leitura</span>
         </div>
       </a>
-      <a href="#" class="niche-card">
-        <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1499750310159-5b5b1b5b5b5b?w=600&q=80" alt="Carreira"></div>
+      <a href="artigo.html" class="niche-card">
+        <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&q=80" alt="Carreira"></div>
         <div class="niche-card-body">
           <h4>Transição de Carreira: Por Onde Começar</h4>
           <span>8 min de leitura</span>
@@ -749,7 +741,7 @@ img{max-width:100%;display:block;}
   </div>
 </section>
 
-<!-- SEÇÃO NEGÓCIOS -->
+<!-- NEGÓCIOS -->
 <section class="niche-section" id="negocios">
   <div class="container">
     <div class="section-head">
@@ -761,21 +753,21 @@ img{max-width:100%;display:block;}
       <a href="#" class="section-link">Ver tudo →</a>
     </div>
     <div class="niche-grid">
-      <a href="#" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=600&q=80" alt="Negócios"></div>
         <div class="niche-card-body">
           <h4>Como Começar um Negócio Online com Pouco Dinheiro</h4>
           <span>9 min de leitura</span>
         </div>
       </a>
-      <a href="#" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" alt="Negócios"></div>
         <div class="niche-card-body">
           <h4>Marketing Digital para Pequenos Negócios</h4>
           <span>7 min de leitura</span>
         </div>
       </a>
-      <a href="#" class="niche-card">
+      <a href="artigo.html" class="niche-card">
         <div class="niche-card-img"><img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&q=80" alt="Negócios"></div>
         <div class="niche-card-body">
           <h4>Como Fazer um Plano de Negócios Simples</h4>
@@ -786,7 +778,7 @@ img{max-width:100%;display:block;}
   </div>
 </section>
 
-<!-- NEWSLETTER BIG -->
+<!-- NEWSLETTER -->
 <section class="section">
   <div class="container">
     <div class="newsletter-big">
@@ -804,7 +796,14 @@ img{max-width:100%;display:block;}
 <section class="section" id="sobre" style="padding-top:0;">
   <div class="container">
     <div class="sobre-box">
-      <div class="sobre-icon-big">B</div>
+      <div class="sobre-icon-big">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="none" stroke="#fff" stroke-width="2.5" opacity=".9"/>
+          <path d="M18 40 Q22 22 38 20 Q50 22 46 40 Z" fill="#fff" opacity=".95"/>
+          <path d="M22 40 Q24 30 32 28 Q40 30 42 40 Z" fill="#b88952"/>
+          <circle cx="32" cy="44" r="2.4" fill="#fff"/>
+        </svg>
+      </div>
       <div>
         <span class="section-label">Sobre o portal</span>
         <h2>O que é a BrightNest</h2>
@@ -825,7 +824,18 @@ img{max-width:100%;display:block;}
   <div class="footer-inner">
     <div>
       <div class="footer-brand">
-        <span class="logo-mark">B</span>
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="lgf" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#d4a978"/>
+              <stop offset="100%" stop-color="#6d8a7c"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="url(#lgf)"/>
+          <path d="M18 40 Q22 22 38 20 Q50 22 46 40 Z" fill="#fff" opacity=".92"/>
+          <path d="M22 40 Q24 30 32 28 Q40 30 42 40 Z" fill="#b88952"/>
+          <circle cx="32" cy="44" r="2.4" fill="#fff"/>
+        </svg>
         <span>BrightNest</span>
       </div>
       <p>Portal editorial independente. Conteúdo claro, útil e original sobre temas práticos do dia a dia.</p>
@@ -869,7 +879,6 @@ img{max-width:100%;display:block;}
   </div>
 </footer>
 
-<!-- COOKIE BAR -->
 <div class="cookie-bar" id="cookieBar">
   <p><i>🍪</i> Usamos cookies para melhorar sua experiência. Ao continuar, você concorda com nossa <a href="#">Política de Privacidade</a>.</p>
   <div class="cookie-actions">
@@ -879,13 +888,11 @@ img{max-width:100%;display:block;}
 </div>
 
 <script>
-/* ============ SLIDER ============ */
 (function(){
   const slides = document.querySelectorAll('.slide');
   const dots = document.querySelectorAll('.slider-nav button');
   let current = 0;
   let interval;
-
   function goTo(index){
     slides.forEach((s,i)=>s.classList.toggle('active', i===index));
     dots.forEach((d,i)=>d.classList.toggle('active', i===index));
@@ -895,15 +902,11 @@ img{max-width:100%;display:block;}
   function prev(){ goTo((current-1+slides.length)%slides.length); }
   function start(){ interval = setInterval(next, 6000); }
   function reset(){ clearInterval(interval); start(); }
-
   dots.forEach((d,i)=>d.addEventListener('click',()=>{ goTo(i); reset(); }));
   document.getElementById('nextSlide').addEventListener('click',()=>{ next(); reset(); });
   document.getElementById('prevSlide').addEventListener('click',()=>{ prev(); reset(); });
-
   start();
 })();
-
-/* ============ COOKIE BAR ============ */
 (function(){
   const bar = document.getElementById('cookieBar');
   document.getElementById('acceptCookies').addEventListener('click', ()=> bar.classList.add('hidden'));
